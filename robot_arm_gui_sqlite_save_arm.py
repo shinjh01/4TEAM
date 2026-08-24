@@ -23,14 +23,14 @@ from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 ser = None
 
 # Wi-Fi / TCP 설정
-ESP_IP = "192.168.0.89"
+ESP_IP = "192.168.0.83"
 ESP_PORT = 5000
 
 
 class WifiSocketAdapter:
     """기존 ser.write()/ser.is_open 구조를 그대로 쓰기 위한 TCP 어댑터"""
 
-    def __init__(self, host, port, timeout=3.0):
+    def __init__(self, host,port, timeout=3.0):
         self.host = host
         self.port = port
         self.timeout = timeout
